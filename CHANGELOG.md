@@ -1,6 +1,24 @@
 # Changelog
 
+### 1.10.0 | Easier PHP and web-server upgrades
+2026-12-10
 
+### New Features
+- Web servers: change a web server's version, or switch between Apache and Nginx. Your sites are tested on the new server before they move, and the old server is archived to backups\web.
+- Web servers: your custom config files and changes can be moved to the new version automatically
+- PHP: switching PHP versions can move your php.ini settings and extensions (like Xdebug) to the new version
+
+  
+### Improved
+- Web servers: Apache builds from WampServer now work
+- Web servers: Apache servers can now run PHP 5.6
+- Web servers: ForgeKit now checks for clashes on Nginx's PHP port (its port + 1000)
+- Web servers: stopping an Nginx server with a broken config no longer leaves Nginx running in the background
+- PHP: PHP 5.6 is now available to install, for old projects
+- PHP: PHP versions before 7.2 now load their extensions properly
+- PHP: fixed the "Cannot load Zend OPcache - extension already loaded" warning
+                                         
+---
 
 ### 1.9.2 | Download and First Setup Improvements
 2026-11-25
